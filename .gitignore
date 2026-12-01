@@ -1,0 +1,11 @@
+# Segredos - nunca versionar
+.env
+
+# Dados gerados localmente
+vendas_geradas/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
